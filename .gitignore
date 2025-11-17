@@ -1,0 +1,5 @@
+brillx/node_modules/
+brillx/.env.local
+brillx/.next/
+backend/.env
+backend/__pycache__/

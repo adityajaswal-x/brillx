@@ -1,0 +1,140 @@
+/* SideMenuStyle.css */
+
+/* --- SIDE MENU STYLES --- */
+.side-menu {
+    position: fixed;
+    top: 70px;
+    left: -250px;
+    width: 230px;
+    height: calc(100vh - 70px);
+    background-color: var(--nav-bg-primary);
+    border-right: 1px solid var(--border-color);
+    z-index: 999;
+    padding: 0;
+    transition: left 0.3s ease;
+    overflow-y: auto;
+  }
+  
+  .side-menu.active {
+    left: 0;
+  }
+
+  .side-menu::-webkit-scrollbar {
+    display: none;
+  }
+  .side-menu.active::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Menu Items Container */
+  .menu-items {
+    padding: 2px 0;
+  }
+  
+  /* Menu Section Headers */
+  .menu-section {
+    font-size: 12px;
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 8px 20px 8px 20px;
+    margin-top: 5px;
+  }
+  
+  .menu-section:first-child {
+    margin-top: 0;
+  }
+  
+  /* Menu Items */
+  .menu-item {
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin: 2px 0;
+    text-decoration: none;
+    color: var(--text-primary);
+  }
+  
+  /* Simple Hover Effect */
+  .menu-item:hover {
+    background-color: var(--hover-bg);
+    margin-left: 5px;
+  }
+  
+  /* Active State */
+  .menu-item.active {
+    background-color: #e8f2ff;
+    border-left: 3px solid #3a86ff;
+  }
+  
+  .menu-item.active .menu-icon {
+    color: #3a86ff;
+  }
+  
+  .menu-item.active .menu-text {
+    color: #3a86ff;
+    font-weight: 500;
+  }
+  
+  /* Menu Icons */
+  .menu-icon {
+    width: 16px;
+    height: 16px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    text-align: center;
+  }
+  
+  /* Menu Text */
+  .menu-text {
+    font-size: 14px;
+    color: var(--text-primary);
+    font-weight: 400;
+  }
+  
+  /* Hover effect on text and icon */
+  .menu-item:hover .menu-text {
+    color: #3a86ff;
+  }
+  
+  .menu-item:hover .menu-icon {
+    color: #3a86ff;
+  }
+  
+  /* Menu Animation */
+  @keyframes fadeSlideUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .side-menu.active .menu-item {
+    animation: fadeSlideUp 0.4s ease forwards;
+    opacity: 0;
+  }
+  
+  .side-menu.active .menu-item:nth-child(2) { animation-delay: 0.1s; }
+  .side-menu.active .menu-item:nth-child(3) { animation-delay: 0.15s; }
+  .side-menu.active .menu-item:nth-child(5) { animation-delay: 0.2s; }
+  .side-menu.active .menu-item:nth-child(6) { animation-delay: 0.25s; }
+  .side-menu.active .menu-item:nth-child(7) { animation-delay: 0.3s; }
+  .side-menu.active .menu-item:nth-child(8) { animation-delay: 0.35s; }
+  .side-menu.active .menu-item:nth-child(9) { animation-delay: 0.4s; }
+  .side-menu.active .menu-item:nth-child(11) { animation-delay: 0.45s; }
+  .side-menu.active .menu-item:nth-child(12) { animation-delay: 0.5s; }
+  .side-menu.active .menu-item:nth-child(13) { animation-delay: 0.55s; }
+  .side-menu.active .menu-item:nth-child(15) { animation-delay: 0.6s; }
+  .side-menu.active .menu-item:nth-child(16) { animation-delay: 0.65s; }
+  .side-menu.active .menu-item:nth-child(18) { animation-delay: 0.7s; }
+  
+
+  

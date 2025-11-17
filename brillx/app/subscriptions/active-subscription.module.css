@@ -1,0 +1,464 @@
+.container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 5rem 1.5rem;
+  }
+  
+  .header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    color: white;
+  }
+  
+  .statusBadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(16, 185, 129, 0.2);
+    border: 2px solid #10b981;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+  }
+  
+  .checkIcon {
+    width: 20px;
+    height: 20px;
+    color: #10b981;
+  }
+  
+  .title {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+  }
+  
+  .subtitle {
+    font-size: 1.25rem;
+    opacity: 0.95;
+    line-height: 1.6;
+  }
+  
+  /* Content Grid */
+  .contentGrid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+  }
+  
+  /* Main Card */
+  .mainCard {
+    background: white;
+    border-radius: 20px;
+    padding: 3rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+  }
+  
+  .cardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+  }
+  
+  .planName {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.25rem;
+  }
+  
+  .billingInfo {
+    color: #6b7280;
+    font-size: 1rem;
+  }
+  
+  .priceTag {
+    display: flex;
+    align-items: baseline;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    color: white;
+  }
+  
+  .currency {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-right: 0.25rem;
+  }
+  
+  .amount {
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1;
+  }
+  
+  .period {
+    font-size: 0.875rem;
+    margin-left: 0.25rem;
+    opacity: 0.9;
+  }
+  
+  .divider {
+    height: 1px;
+    background: #e5e7eb;
+    margin: 2rem 0;
+  }
+  
+  /* Billing Section */
+  .billingSection {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  
+  .infoRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .label {
+    color: #6b7280;
+    font-size: 0.95rem;
+    font-weight: 500;
+  }
+  
+  .value {
+    color: #1f2937;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  
+  /* Features Section */
+  .featuresSection {
+    margin-bottom: 2rem;
+  }
+  
+  .featuresTitle {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+  }
+  
+  .features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+  
+  .features li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #4b5563;
+    font-size: 0.95rem;
+  }
+  
+  .featureCheckIcon {
+    width: 18px;
+    height: 18px;
+    color: #10b981;
+    flex-shrink: 0;
+  }
+  
+  /* Action Buttons */
+  .actionButtons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .upgradeButton,
+  .invoiceButton {
+    padding: 1rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .upgradeButton {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+  }
+  
+  .upgradeButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+  }
+  
+  .invoiceButton {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+  
+  .invoiceButton:hover {
+    background: #e5e7eb;
+    transform: translateY(-2px);
+  }
+  
+  /* Side Cards */
+  .sideCards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .sideCard,
+  .dangerCard {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  }
+  
+  .sideCardTitle,
+  .dangerCardTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+  }
+  
+  /* Quick Actions */
+  .quickActions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .actionItem {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.875rem;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #4b5563;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-align: left;
+  }
+  
+  .actionItem:hover {
+    background: #f3f4f6;
+    border-color: #667eea;
+    color: #667eea;
+  }
+  
+  .actionIcon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+  
+  /* Support Card */
+  .supportText {
+    color: #6b7280;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+  
+  .supportButton {
+    width: 100%;
+    padding: 0.875rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .supportButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+  }
+  
+  /* Danger Card */
+  .dangerCard {
+    border: 2px solid #fee2e2;
+  }
+  
+  .dangerCardTitle {
+    color: #dc2626;
+  }
+  
+  .dangerText {
+    color: #6b7280;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+  
+  .cancelButton {
+    width: 100%;
+    padding: 0.875rem;
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .cancelButton:hover {
+    background: #fecaca;
+    border-color: #dc2626;
+  }
+  
+  /* Modal */
+  .modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 1.5rem;
+  }
+  
+  .modal {
+    background: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  }
+  
+  .modalTitle {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+  }
+  
+  .modalText {
+    color: #6b7280;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+  }
+  
+  .modalActions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .modalCancelButton,
+  .modalConfirmButton {
+    padding: 1rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .modalCancelButton {
+    background: #f3f4f6;
+    color: #1f2937;
+  }
+  
+  .modalCancelButton:hover:not(:disabled) {
+    background: #e5e7eb;
+  }
+  
+  .modalConfirmButton {
+    background: #dc2626;
+    color: white;
+  }
+  
+  .modalConfirmButton:hover:not(:disabled) {
+    background: #b91c1c;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.3);
+  }
+  
+  .modalCancelButton:disabled,
+  .modalConfirmButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .contentGrid {
+      grid-template-columns: 1fr;
+    }
+  
+    .features {
+      grid-template-columns: 1fr;
+    }
+  
+    .actionButtons {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .container {
+      padding: 2rem 1rem;
+    }
+  
+    .title {
+      font-size: 2rem;
+    }
+  
+    .subtitle {
+      font-size: 1rem;
+    }
+  
+    .mainCard {
+      padding: 2rem;
+    }
+  
+    .cardHeader {
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+  
+    .priceTag {
+      width: 100%;
+      justify-content: center;
+    }
+  
+    .modal {
+      padding: 2rem;
+    }
+  
+    .modalActions {
+      grid-template-columns: 1fr;
+    }
+  }
+  

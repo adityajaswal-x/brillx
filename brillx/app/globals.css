@@ -1,0 +1,204 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+:root {
+  /* Backgrounds */
+  --bg-primary: #fffcfc;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #f5f7fa;
+  --bg-card: #ffffff;
+  --bg-hover: #f0f0f0;
+  
+  /* Text Colors */
+  --text-primary-main: #000;
+  --text-secondary-main: #333;
+  --text-primary: #333;
+  --text-secondary: #666;
+  --text-tertiary: #888;
+  --text-heading: #1a1a1a;
+  --text-subheading: #2d3748;
+  --text-muted: #718096;
+  --text-light: #a0aec0;
+  
+  /* Borders */
+  --border-color: #e0e0e0;
+  --border: #ddd;
+  --border-light: #f0f2f5;
+  --border-medium: #e2e8f0;
+  --border-card: #f7fafc;
+  --search-border: #ddd;
+  
+  /* Interactive Elements */
+  --search-focus: #3a86ff;
+  --hover-bg: #f0f0f0;
+  --hover-border: #3a86ff;
+  
+  /* Navigation */
+  --nav-bg-primary: #fffcfc;
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-button: linear-gradient(90deg, #3a86ff, #2667cc);
+  
+  /* Accent Colors */
+  --accent-primary: #3a86ff;
+  --accent-primary-hover: #2667cc;
+  --accent-success: #00c853;
+  --accent-error: #ff3d00;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 25px rgba(0, 0, 0, 0.15);
+  --shadow-focus: 0 0 0 3px rgba(58, 134, 255, 0.1);
+  
+  /* Status Colors */
+  --status-progress-bg: #e3f2fd;
+  --status-progress-text: #1976d2;
+  --status-completed-bg: #e8f5e8;
+  --status-completed-text: #2e7d32;
+  --status-not-started-bg: #f5f5f5;
+  --status-not-started-text: #757575;
+  
+  /* Banner Overlay */
+  --banner-overlay: rgba(255, 255, 255, 0.1);
+  --banner-btn-bg: rgba(255, 255, 255, 0.2);
+  --banner-btn-border: rgba(255, 255, 255, 0.3);
+  --banner-btn-hover: rgba(255, 255, 255, 0.3);
+  
+  /* Progress Bar */
+  --progress-bg: #e2e8f0;
+  --progress-fill: linear-gradient(90deg, #3a86ff, #2667cc);
+  
+  /* Icon Backgrounds */
+  --icon-bg: #f7fafc;
+  --icon-color: #3a86ff;
+}
+
+html.dark {
+  /* Backgrounds */
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #2a2a2a;
+  --bg-tertiary: #1a1a1a;
+  --bg-card: #1e1e1e;
+  --bg-hover: #2a2a2a;
+  
+  /* Text Colors */
+  --text-primary-main: #fff;
+  --text-secondary-main: #e0e0e0;
+  --text-primary: #e0e0e0;
+  --text-secondary: #b0b0b0;
+  --text-tertiary: #888;
+  --text-heading: #ffffff;
+  --text-subheading: #e0e0e0;
+  --text-muted: #9ca3af;
+  --text-light: #6b7280;
+  
+  /* Borders */
+  --border-color: #333;
+  --border: #444;
+  --border-light: #2a2a2a;
+  --border-medium: #374151;
+  --border-card: #2a2a2a;
+  --search-border: #444;
+  
+  /* Interactive Elements */
+  --search-focus: #5a9eff;
+  --hover-bg: #2a2a2a;
+  --hover-border: #5a9eff;
+  
+  /* Navigation */
+  --nav-bg-primary: #23272f;
+  
+  /* Gradients - Keep same for consistency */
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-button: linear-gradient(90deg, #5a9eff, #3a86ff);
+  
+  /* Accent Colors */
+  --accent-primary: #5a9eff;
+  --accent-primary-hover: #3a86ff;
+  --accent-success: #00e676;
+  --accent-error: #ff5252;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 2px 10px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 25px rgba(0, 0, 0, 0.6);
+  --shadow-focus: 0 0 0 3px rgba(90, 158, 255, 0.2);
+  
+  /* Status Colors */
+  --status-progress-bg: #1e3a5f;
+  --status-progress-text: #60a5fa;
+  --status-completed-bg: #1e3a2f;
+  --status-completed-text: #4ade80;
+  --status-not-started-bg: #2a2a2a;
+  --status-not-started-text: #9ca3af;
+  
+  /* Banner Overlay */
+  --banner-overlay: rgba(255, 255, 255, 0.05);
+  --banner-btn-bg: rgba(255, 255, 255, 0.1);
+  --banner-btn-border: rgba(255, 255, 255, 0.2);
+  --banner-btn-hover: rgba(255, 255, 255, 0.15);
+  
+  /* Progress Bar */
+  --progress-bg: #374151;
+  --progress-fill: linear-gradient(90deg, #5a9eff, #3a86ff);
+  
+  /* Icon Backgrounds */
+  --icon-bg: #2a2a2a;
+  --icon-color: #5a9eff;
+}
+
+
+
+.main-body {
+  /* margin-top: 60px;
+  padding: 20px; */
+  transition: margin-left 0.3s ease;
+}
+
+
+.main-body.expanded {
+  margin-left: 229px;
+}
+
+
+.side-menu.active ~ .main-body {
+  margin-left: 229px;
+}
+
+
+.main-content {
+  margin-top: 60px;
+  padding: 30px;
+}
+
+/* body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+/* * { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; }
+.container { max-width: 960px; margin: 2rem auto; padding: 0 1rem; }
+.nav { display: flex; gap: 1rem; padding: 1rem; border-bottom: 1px solid #eee; }
+.nav a { text-decoration: none; } */

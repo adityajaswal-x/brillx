@@ -1,0 +1,349 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  } */
+  
+  body {
+    background-color: #f5f7fa;
+    color: #333;
+  }
+
+/* Main Content */
+/* .main-content {
+  margin-top: 60px;
+  padding-left: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+.main-content.expanded {
+  margin-left: 250px;
+}
+
+.side-menu.active ~ .main-content {
+  margin-left: 240px;
+} */
+
+/* Batches Container Styles */
+.batches-container {
+  padding: 0px 0;
+}
+
+.batches-header {
+  margin-bottom: 20px;
+}
+
+.batches-header h1 {
+  font-size: 28px;
+  color: #1a1a1a;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.batches-subtitle {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.batches-filters, .filter-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.filter-btn.active, .filter-btn:hover {
+  background: #3a86ff;
+  color: white;
+  border-color: #3a86ff;
+}
+
+.batches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+/* Professional Batch Card Styles */
+.batch-card {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.batch-card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  border-color: #3a86ff;
+}
+
+.batch-header {
+  padding: 24px 24px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  position: relative;
+}
+
+.batch-category {
+  display: inline-block;
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.batch-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.batch-instructor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.batch-content {
+  padding: 20px 24px 24px;
+}
+
+.batch-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.meta-item {
+  text-align: left;
+}
+
+.meta-label {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 500;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.meta-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.batch-schedule {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.schedule-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.schedule-icon {
+  width: 32px;
+  height: 32px;
+  background: #f8fafc;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3a86ff;
+  font-size: 14px;
+  border: 1px solid #e2e8f0;
+}
+
+.schedule-info {
+  flex: 1;
+}
+
+.schedule-label {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.schedule-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.batch-progress {
+  margin-bottom: 20px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.progress-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.progress-percentage {
+  font-size: 14px;
+  font-weight: 600;
+  color: #3a86ff;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #3a86ff;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.batch-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn-primary {
+  background: #3a86ff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: white;
+  color: #3a86ff;
+  border: 1px solid #3a86ff;
+}
+
+.btn-secondary:hover {
+  background: #3a86ff;
+  color: white;
+}
+
+.btn-live {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-live:hover {
+  background: #dc2626;
+}
+
+.status-indicator {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.status-live {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.status-featured {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .batches-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .batches-header {
+    margin-bottom: 20px;
+  }
+  
+  .batches-filters, .filter-buttons {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+  
+  .search-box {
+    width: 200px;
+  }
+  
+  .batch-schedule {
+    grid-template-columns: 1fr;
+  }
+  
+  .batch-meta {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+}
